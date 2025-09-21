@@ -1,15 +1,24 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  --background: hsl(218, 23%, 16%);
   --foreground: #171717;
+  --blue200: hsl(193, 38%, 86%);
+  --blue600: hsl(217, 19%, 38%);
+  --blue900: hsl(217, 19%, 24%);
+  --green300: hsl(150, 100%, 66%);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-blue200: var(--blue200);
+  --color-blue600: var(--blue600);
+  --color-blue900: var(--blue900);
+  --color-green300: var(--green300);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-manrope: var(--font-manrope);
 }
 
 @media (prefers-color-scheme: dark) {
